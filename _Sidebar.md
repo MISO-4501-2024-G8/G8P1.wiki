@@ -1,4 +1,4 @@
-## [Proyecto 1](https://github.com/MISO-4501-2024-G8/G8P1/wiki)
+## [Proyecto Final 1](https://github.com/MISO-4501-2024-G8/G8P1/wiki)
 
 > [Semana 1](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_1)
 
