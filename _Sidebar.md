@@ -5,3 +5,13 @@
 > [Semana 2](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_2)
 
 > [Semana 3](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_3)
+
+> [Semana 4](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_4)
+
+> [Semana 5](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_5)
+
+> [Semana 6](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_6)
+
+> [Semana 7](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_7)
+
+> [Semana 8](https://github.com/MISO-4501-2024-G8/G8P1/wiki/week_8)
