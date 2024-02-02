@@ -14,7 +14,7 @@
 |#|Acuerdo|
 |-|-------|
 |1|Llegar a tiempo para las Reuniones (5 minutos antes).|
-|2|Reuniones los días Lunes, miércoles y viernes de 7 a 8:30 pm para definir lineamientos y actividades individuales que permitan llegar a los objetivos|
+|2|Reuniones los días Lunes, Miércoles y Viernes de 7 a 8:30 pm para definir lineamientos y actividades individuales que permitan llegar a los objetivos|
 |3|Actualizar los estados de las actividades en el tablero Scrum de Jira|
 |4|Cuando cada miembro del equipo finalice sus desarrollos se deberá pasar el código a su rama de pruebas, cuando estas finalicen se deberá hacer pull request a la rama de **qa**, tras validar que todo está ok se realiza el merge con la rama **staging** y de ahí a GitHub Actions para el monitoreo del estado, cuando esto pase se dispondrá a pasar a la rama **master** cuando se verifique que todo el desarrollo esta ok|
 |5|Si algún miembro del equipo tiene un problema y esté tarda más de una hora en investigación se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados.|
