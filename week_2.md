@@ -7,6 +7,6 @@
 * Hoja de trabajo: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EQvgzdTGbixEvXcKaUHA2HUBa1VrY8M7xrIxe8C9B5vTpQ?e=w8hZVf)
 * Documento de estrategia de pruebas: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EUYSm4SLPbhHg7SJN3FzBaoBxE6KAsX9N4WKt1nPcZLy9A?e=Niw1Wg)
 * Visión de arquitectura: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/Ee8MyYtWhTBNqL3IXDAiuMwBvp0lbqdgYeJgAQJiP8Ms-w?e=92UZiy)
-* Tablero del proyecto - Backlog: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISO/boards/1/backlog)
+* Tablero del proyecto - Backlog: [Link](https://jsanchezl.atlassian.net/browse/G8MISO-40)
 * Tablero de Actividades Semanal: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
 * Video de Evidencias: [Link](https://uniandes.voicethread.com/share/26516592/)
