@@ -4,4 +4,4 @@
 * Documento de estrategia de pruebas: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EWROSranl-VPntocOdKARuMByyMqBHcSrZlYY1Exd2n6wA?e=wkf5MD)
 * Definición de frameworks y ambientes: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EWFHFFWQIplDiVWq75lBY1gBiMbq5ctKZFZ9EbGnk_CtWQ?e=fGHROD)
 * Plan de trabajo y tablero: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
-* Showcase: [Link]()
+* Showcase: [Link](https://uniandes.voicethread.com/share/26781942/)
