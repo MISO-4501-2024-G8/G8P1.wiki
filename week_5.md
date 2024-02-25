@@ -8,6 +8,6 @@
 2. Experimentos:
 * Experimento 1: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/ETC76O9lyTFLnUQb1hK9RYYBSxnla4w_NCWtVghkFK4WGA?e=bQ659u)
 * Experimento 2: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/ESVGauimQYdEjBAkZHS6I7cBsUPE-cDe-kWoDdhnzKPQeQ?e=DW17SU)
-2. Documento de estrategia de pruebas: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EaY5v9cgPKFOgm5Q5kAqRXkBiJk5NU5hsWUJY4DLPAgCSg?e=aswLfQ)
-3. Plan de trabajo y tablero: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
-4. Showcase: [Link](https://uniandes.voicethread.com/share/27041680/)
+3. Documento de estrategia de pruebas: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EaY5v9cgPKFOgm5Q5kAqRXkBiJk5NU5hsWUJY4DLPAgCSg?e=aswLfQ)
+4. Plan de trabajo y tablero: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
+5. Showcase: [Link](https://uniandes.voicethread.com/share/27041680/)
