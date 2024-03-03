@@ -10,4 +10,4 @@
 * Design System y Mockup Web: [Link](https://www.figma.com/file/yQGMxfp5LdiZK0yfXP8CJ2/SportApp?type=design&node-id=0%3A1&mode=design&t=76SaWBdcXu1b0z3o-1)
 * Prototipo Web: [Link](https://www.figma.com/proto/yQGMxfp5LdiZK0yfXP8CJ2/SportApp?type=design&node-id=49-5245&t=76SaWBdcXu1b0z3o-0&scaling=scale-down&page-id=49%3A5056&starting-point-node-id=49%3A5245)
 6. Plan de trabajo y tablero: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
-7. Showcase: [Link]()
+7. Showcase: [Link](https://uniandes.voicethread.com/share/27272928/)
