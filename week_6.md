@@ -1,5 +1,5 @@
 # Semana 6
-
+1. Documento de Hoja de Trabajo Actualizado: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/ETItPpOPo4RKtSCvwToOcxcBB0mQe3y03zSFXwQm8Q2RXA?e=6vt20v)
 1. Documento de experimento 1: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/EdsWArsXd2pNm0BIf3o805kBfzoKzOFn8iFPlnfy-M7vbA?e=kJ7iEv)
 2. Documento de experimento 2: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/EVKL2-hBfjtIkiol1ayk0qkBsUVbVLe7lry_kvdvu0KDGw?e=MQeDyb)
 3. Avance Ejecución Experimentos (Videos): [Link](https://uniandes-my.sharepoint.com/:f:/g/personal/a_cardenasj_uniandes_edu_co/Er2TpiTKLm1IucM0I5Y4iJUBsrS2YZUR3KCMOCS0PmhyVA?e=kzjGqQ)
