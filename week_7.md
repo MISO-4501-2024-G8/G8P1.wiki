@@ -12,4 +12,4 @@
 4. Documento de Hoja de Trabajo Actualizado: [Link](https://uniandes-my.sharepoint.com/:p:/g/personal/a_cardenasj_uniandes_edu_co/Edx8JRbweHFNsyD8IZ9jmesBdjRh7o-PU_8OXa5IX0ndrA?e=Wb7W1g)
 5. Versión inicial del plan de trabajo Proyecto Final 2: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISO/boards/1/backlog)
 6. Plan de trabajo y tablero: [Link](https://jsanchezl.atlassian.net/jira/software/projects/G8MISOI/boards/6)
-7. Showcase: [Link]()
+7. Showcase: [Link](https://uniandes.voicethread.com/share/27350022/)
