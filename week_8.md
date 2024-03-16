@@ -13,7 +13,7 @@
 
 > 3.3 Versión final del prototipo - Movil:
 > * Mockups: [Link](https://www.figma.com/file/yQGMxfp5LdiZK0yfXP8CJ2/SportApp?type=design&node-id=163%3A17533&mode=design&t=kuNM8zqOX4t6nyVH-1)
-> * Prototipo: [Link](https://www.figma.com/proto/yQGMxfp5LdiZK0yfXP8CJ2/SportApp?type=design&node-id=186-17542&t=kuNM8zqOX4t6nyVH-0&scaling=scale-down&page-id=163%3A17533&starting-point-node-id=186%3A17542)
+> * Prototipo: [Link](https://www.figma.com/proto/yQGMxfp5LdiZK0yfXP8CJ2/SportApp?type=design&node-id=186-17542&t=bNfniapOUS92zJ2W-0&scaling=scale-down&page-id=163%3A17533&starting-point-node-id=186%3A17542)
 > * Guía de usuario - Movil:[Link](https://uniandes-my.sharepoint.com/:b:/g/personal/a_cardenasj_uniandes_edu_co/EZV3kvFvaDJGpbxzDHU0kjABknDcmXsZVTC8qg9m16vpow?e=E6JBn5)
 
 4. Documento de lecciones aprendidas Proyecto I: [Link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_cardenasj_uniandes_edu_co/EfrUaxECfGpJu-j9Qcx0jAgBX9EjXaKclB5rXf9ZPhb3yg?e=ldAvfL)
